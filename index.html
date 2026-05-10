@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Aradhya — Web Developer & Cybersecurity Enthusiast</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- Loader -->
+  <div id="loader">
+    <div class="loader-inner">
+      <span class="loader-text">ADN</span>
+      <div class="loader-bar"></div>
+    </div>
+  </div>
+
+  <!-- Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Background -->
+  <div class="bg-grid"></div>
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="logo">ADN<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Hire Me</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="hero-eyebrow"><span class="dot"></span> Available for Freelance</p>
+        <h1 class="hero-name">
+          <span class="line-wrap"><span class="line-inner">Hi, I'm</span></span>
+          <span class="line-wrap"><span class="line-inner name-accent">Aradhya.</span></span>
+        </h1>
+        <p class="hero-role">
+          <span id="typewriter"></span><span class="cursor-blink">|</span>
+        </p>
+        <p class="hero-desc">Crafting digital experiences from Kathmandu, Nepal — where mountains meet code. I build fast, beautiful websites and take security seriously.</p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn-primary">View My Work</a>
+          <a href="#contact" class="btn-ghost">Let's Talk <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="hero-socials">
+          <a href="mailto:aradh01nepal@hmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+          <a href="tel:+9779768465200" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+          <a href="https://www.linkedin.com/in/aradhya-upadhyaya-462499349/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="https://github.com/hungrybox09" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+      <div class="hero-photo-wrap">
+        <div class="photo-ring ring-1"></div>
+        <div class="photo-ring ring-2"></div>
+        <div class="photo-ring ring-3"></div>
+        <div class="photo-glow"></div>
+        <div class="photo-frame">
+          <div class="photo-placeholder">
+            <img src="aradhya.jpg" alt="Aradhya" style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+          </div>
+        </div>
+        <div class="photo-badge"><i class="fa-solid fa-shield-halved"></i> Security First</div>
+        <div class="photo-badge-2"><i class="fa-solid fa-code"></i> Full Stack</div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="section-label">01 / About</div>
+      <div class="about-grid">
+        <div class="about-left reveal">
+          <h2 class="section-title">A developer who builds with <span class="accent">purpose</span></h2>
+          <p>I'm Aradhya, a web developer and cybersecurity enthusiast based in Kathmandu, Nepal. I specialise in crafting high-performance, visually compelling websites for clients who demand the best.</p>
+          <p>My work sits at the intersection of clean design, robust code, and security-conscious development — because a beautiful website means nothing if it's not safe and fast.</p>
+          <div class="about-stats">
+            <div class="stat"><span class="stat-num">10+</span><span class="stat-label">Projects Delivered</span></div>
+            <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Client Satisfaction</span></div>
+            <div class="stat"><span class="stat-num">2+</span><span class="stat-label">Years Experience</span></div>
+          </div>
+          <a href="#contact" class="btn-primary">Get In Touch</a>
+        </div>
+        <div class="about-right reveal">
+          <div class="about-card">
+            <div class="card-icon"><i class="fa-solid fa-laptop-code"></i></div>
+            <h3>Web Development</h3>
+            <p>From concept to deployment — clean, performant, responsive websites built with modern standards.</p>
+          </div>
+          <div class="about-card">
+            <div class="card-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <h3>Cybersecurity</h3>
+            <p>Security isn't an afterthought. I build with input sanitization, secure backends, and best practices baked in.</p>
+          </div>
+          <div class="about-card">
+            <div class="card-icon"><i class="fa-solid fa-rocket"></i></div>
+            <h3>Freelancing</h3>
+            <p>Direct, professional collaboration. I deliver on time, communicate clearly, and build for the long haul.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-label">02 / Skills</div>
+      <h2 class="section-title reveal">Tools of the <span class="accent">trade</span></h2>
+      <div class="skills-grid reveal">
+        <div class="skill-item" data-level="95">
+          <div class="skill-icon"><i class="fa-brands fa-html5"></i></div>
+          <div class="skill-info">
+            <div class="skill-header"><span>HTML5</span><span class="skill-pct">95%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+          </div>
+        </div>
+        <div class="skill-item" data-level="90">
+          <div class="skill-icon"><i class="fa-brands fa-css3-alt"></i></div>
+          <div class="skill-info">
+            <div class="skill-header"><span>CSS3 / Animations</span><span class="skill-pct">90%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          </div>
+        </div>
+        <div class="skill-item" data-level="82">
+          <div class="skill-icon"><i class="fa-brands fa-js"></i></div>
+          <div class="skill-info">
+            <div class="skill-header"><span>JavaScript</span><span class="skill-pct">82%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+          </div>
+        </div>
+        <div class="skill-item" data-level="80">
+          <div class="skill-icon"><i class="fa-brands fa-php"></i></div>
+          <div class="skill-info">
+            <div class="skill-header"><span>PHP & MySQL</span><span class="skill-pct">80%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          </div>
+        </div>
+        <div class="skill-item" data-level="85">
+          <div class="skill-icon"><i class="fa-brands fa-git-alt"></i></div>
+          <div class="skill-info">
+            <div class="skill-header"><span>Git & GitHub</span><span class="skill-pct">85%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          </div>
+        </div>
+        <div class="skill-item" data-level="75">
+          <div class="skill-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <div class="skill-info">
+            <div class="skill-header"><span>Cybersecurity Basics</span><span class="skill-pct">75%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+          </div>
+        </div>
+        <div class="skill-item" data-level="78">
+          <div class="skill-icon"><i class="fa-solid fa-server"></i></div>
+          <div class="skill-info">
+            <div class="skill-header"><span>Hosting & Deployment</span><span class="skill-pct">78%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+          </div>
+        </div>
+        <div class="skill-item" data-level="72">
+          <div class="skill-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+          <div class="skill-info">
+            <div class="skill-header"><span>Responsive Design</span><span class="skill-pct">92%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-label">03 / Projects</div>
+      <h2 class="section-title reveal">Work that <span class="accent">speaks</span></h2>
+      <div class="projects-grid">
+
+        <div class="project-card reveal">
+          <div class="project-img">
+            <div class="project-img-bg" style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);">
+              <div class="project-mockup">
+                <div class="mockup-bar"><span></span><span></span><span></span></div>
+                <div class="mockup-content">
+                  <div class="mockup-line w80"></div>
+                  <div class="mockup-line w60"></div>
+                  <div class="mockup-line w90"></div>
+                  <div class="mockup-block" style="background:#4ade80aa"></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-overlay">
+              <a href="https://hungrybox09.github.io/bluemimosathecafe/" target="_blank" class="project-link">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+            <h3>Blue Mimosa Café</h3>
+            <p>A modern, elegant restaurant website for Blue Mimosa Café — featuring menu display, ambiance photography, and a seamless mobile experience.</p>
+            <a href="https://hungrybox09.github.io/bluemimosathecafe/" target="_blank" class="project-cta">View Live <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-img">
+            <div class="project-img-bg" style="background: linear-gradient(135deg, #1a0a00 0%, #3d1c00 50%, #7c3900 100%);">
+              <div class="project-mockup">
+                <div class="mockup-bar"><span></span><span></span><span></span></div>
+                <div class="mockup-content">
+                  <div class="mockup-line w80"></div>
+                  <div class="mockup-line w60"></div>
+                  <div class="mockup-line w90"></div>
+                  <div class="mockup-block" style="background:#fb923caa"></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-overlay">
+              <a href="https://hungrybox09.github.io/royalcafenp/" target="_blank" class="project-link">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+            <h3>Royal Café Nepal</h3>
+            <p>A premium café website for Royal Café Nepal — rich visuals, warm tones, and a user experience that captures Nepali hospitality.</p>
+            <a href="https://hungrybox09.github.io/royalcafenp/" target="_blank" class="project-cta">View Live <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="project-card reveal coming-soon-card">
+          <div class="project-img">
+            <div class="project-img-bg" style="background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);">
+              <div class="coming-soon-inner">
+                <i class="fa-solid fa-code"></i>
+                <p>Next Project Loading…</p>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags"><span>Coming Soon</span></div>
+            <h3>Ecommerce Website </h3>
+            <p>A modern eCommerce platform featuring product listings, shopping cart functionality, secure checkout, and a smooth user experience. Currently in development.
+</p>
+            <span class="project-cta muted">In Progress…</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="container">
+      <div class="section-label">04 / Services</div>
+      <h2 class="section-title reveal">What I <span class="accent">offer</span></h2>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-num">01</div>
+          <div class="service-icon"><i class="fa-solid fa-globe"></i></div>
+          <h3>Web Development</h3>
+          <p>Full-stack websites built from scratch — fast, secure, and SEO-ready. From landing pages to complex multi-page applications.</p>
+          <ul class="service-list">
+            <li><i class="fa-solid fa-check"></i> Custom HTML/CSS/JS</li>
+            <li><i class="fa-solid fa-check"></i> PHP & MySQL backends</li>
+            <li><i class="fa-solid fa-check"></i> Performance optimized</li>
+          </ul>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-num">02</div>
+          <div class="service-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+          <h3>Landing Pages</h3>
+          <p>High-converting landing pages designed to impress and drive action — perfect for businesses, events, and product launches.</p>
+          <ul class="service-list">
+            <li><i class="fa-solid fa-check"></i> Conversion-focused design</li>
+            <li><i class="fa-solid fa-check"></i> Mobile-first approach</li>
+            <li><i class="fa-solid fa-check"></i> Fast delivery (2–5 days)</li>
+          </ul>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-num">03</div>
+          <div class="service-icon"><i class="fa-solid fa-id-card"></i></div>
+          <h3>Portfolio Websites</h3>
+          <p>Personal branding that opens doors — tailored portfolio sites for creatives, developers, and professionals worldwide.</p>
+          <ul class="service-list">
+            <li><i class="fa-solid fa-check"></i> Premium design quality</li>
+            <li><i class="fa-solid fa-check"></i> Contact form & database</li>
+            <li><i class="fa-solid fa-check"></i> Hosting setup assistance</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-label">05 / Contact</div>
+      <h2 class="section-title reveal">Let's build something <span class="accent">great</span></h2>
+      <div class="contact-grid">
+        <div class="contact-left reveal">
+          <p class="contact-intro">Have a project in mind? I'm currently open to new freelance work. Drop a message and I'll get back to you within 24 hours.</p>
+          <div class="contact-info">
+            <a href="mailto:aradh01nepal@hmail.com" class="contact-link">
+              <div class="contact-link-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <span class="contact-link-label">Email</span>
+                <span class="contact-link-val">aradh01nepal@hmail.com</span>
+              </div>
+            </a>
+            <a href="tel:+9779768465200" class="contact-link">
+              <div class="contact-link-icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <span class="contact-link-label">Phone / WhatsApp</span>
+                <span class="contact-link-val">+977 9768465200</span>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/aradhya-upadhyaya-462499349/" target="_blank" class="contact-link">
+              <div class="contact-link-icon"><i class="fa-brands fa-linkedin"></i></div>
+              <div>
+                <span class="contact-link-label">LinkedIn</span>
+                <span class="contact-link-val">aradhya-upadhyaya</span>
+              </div>
+            </a>
+            <div class="contact-link">
+              <div class="contact-link-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <span class="contact-link-label">Location</span>
+                <span class="contact-link-val">Kathmandu, Nepal 🇳🇵</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-right reveal">
+          <form id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" required/>
+              <span class="field-error" id="nameError"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required/>
+              <span class="field-error" id="emailError"></span>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project…" required></textarea>
+              <span class="field-error" id="messageError"></span>
+            </div>
+            <button type="submit" class="btn-primary form-submit" id="submitBtn">
+              <span class="btn-text">Send Message</span>
+              <span class="btn-loader" style="display:none"><i class="fa-solid fa-spinner fa-spin"></i></span>
+            </button>
+            <div id="formStatus" class="form-status"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">AR<span>.</span></div>
+      <p class="footer-copy">© 2025 Aradhya. Designed & Built with ❤️ in Kathmandu, Nepal.</p>
+      <div class="footer-socials">
+        <a href="mailto:aradh01nepal@hmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="tel:+9779768465200" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+        <a href="https://www.linkedin.com/in/aradhya-upadhyaya-462499349/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://github.com/hungrybox09" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
